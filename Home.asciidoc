@@ -7,3 +7,7 @@ scale mm and auxiliary axis may need work.
 2nd and 3rd copper layers make it a 4 layer board necessary?
 
 image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/s480x480/19225122_924476811023384_3153849075740958674_n.png?oh=1c62bd5211ef4e2e1852bf6cf10f4365&oe=599D7FDA[3d rendered]
+
+parts list shows some questions and one part not found.
+
+image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/p261x260/19275094_924468284357570_7733381328928490161_n.png?oh=9b64ff00e9adfcb91117b9366413a3c6&oe=59DA41D4[parts list]
