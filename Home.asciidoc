@@ -1,0 +1,4 @@
+Welcome to the OpenHardwareExG_Shield wiki!
+
+Kicad files show some libraries looked for opening schematic.
+dril files need to be flattened to one layer.  
