@@ -2,3 +2,5 @@ Welcome to the OpenHardwareExG_Shield wiki!
 
 Kicad files show some libraries looked for opening schematic.
 dril files need to be flattened to one layer.  
+files for fudicials would need to be worked with to transition into macrofab.
+scale mm and auxilery axis may need work. 
