@@ -1,8 +1,9 @@
-Welcome to the OpenHardwareExG_Shield wiki!
+*Welcome to the OpenHardwareExG_Shield wiki!*
 
 Kicad files show some libraries looked for opening schematic.
 dril files need to be flattened to one layer.  
 files for fudicials would need to be worked with to transition into macrofab.
 scale mm and auxiliary axis may need work. 
+2nd and 3rd copper layers make it a 4 layer board necessary?
 
-
+image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/s480x480/19225122_924476811023384_3153849075740958674_n.png?oh=1c62bd5211ef4e2e1852bf6cf10f4365&oe=599D7FDA[3d rendered]
