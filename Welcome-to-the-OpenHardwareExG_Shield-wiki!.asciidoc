@@ -11,3 +11,11 @@ image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/s480x480/19225122_924476811
 parts list shows some questions and one part not found.
 
 image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/p261x260/19275094_924468284357570_7733381328928490161_n.png?oh=9b64ff00e9adfcb91117b9366413a3c6&oe=59DA41D4[parts list]
+
+Openhardwareexg arduino shield component placement parts list and some are not on the list because of the insert atribute maby, and others do not have parts.
+image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19417587_10155320278793815_6573864485039146385_o.jpg?oh=21c3d212a79187bfcfa17be9a510e2e2&oe=59E19529[xyzrs1partslist]
+
+image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19143219_10155320278983815_360023297035972447_o.jpg?oh=6439a4b6b3b96be93fe4b17483cdcff9&oe=59E0FC1F[xyzrspart2]
+
+image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19400226_10155320280393815_2560271777558249102_o.jpg?oh=61fe09ef86cd094fa4a8648cef61b842&oe=59D90190[parts list bom]
+
