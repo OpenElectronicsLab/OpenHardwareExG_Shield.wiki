@@ -13,7 +13,7 @@ parts list labeled gold phoenix mouser had all the parts findable after clarific
 
 image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/p261x260/19275094_924468284357570_7733381328928490161_n.png?oh=9b64ff00e9adfcb91117b9366413a3c6&oe=59DA41D4[parts list]
 
-Openhardwareexg arduino shield component placement parts list and some are not on the list because of the insert atribute maby, and others do not have parts.
+Openhardwareexg arduino shield component placement parts list and some are not on the list because of the insert atribute, and others do not have parts. so force insert option when making the position file in kicad file outputs.
 
 image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19417587_10155320278793815_6573864485039146385_o.jpg?oh=21c3d212a79187bfcfa17be9a510e2e2&oe=59E19529[xyzrspart1]
 
