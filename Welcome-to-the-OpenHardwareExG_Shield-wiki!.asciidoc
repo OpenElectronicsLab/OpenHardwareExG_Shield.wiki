@@ -4,11 +4,12 @@ Kicad files show some libraries looked for opening schematic.
 dril files need to be flattened to one layer.  
 files for fudicials would need to be worked with to transition into macrofab.
 scale mm and auxiliary axis may need work. 
+placement shows components in lower left corner
 2nd and 3rd copper layers make it a 4 layer board necessary?
 
 image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/s480x480/19225122_924476811023384_3153849075740958674_n.png?oh=1c62bd5211ef4e2e1852bf6cf10f4365&oe=599D7FDA[3d rendered]
 
-parts list shows some questions and one part not found.
+parts list labeled gold phoenix mouser had all the parts findable after clarification in octopart
 
 image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/p261x260/19275094_924468284357570_7733381328928490161_n.png?oh=9b64ff00e9adfcb91117b9366413a3c6&oe=59DA41D4[parts list]
 
@@ -20,3 +21,4 @@ image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19143219_101553202789838
 
 image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19400226_10155320280393815_2560271777558249102_o.jpg?oh=61fe09ef86cd094fa4a8648cef61b842&oe=59D90190[parts list bom]
 
+image::https://scontent.fewr1-4.fna.fbcdn.net/v/t31.0-8/19466530_10155329246368815_8868879848710407903_o.jpg?oh=2309e556f992a00d2355260aaed4893d&oe=59CEAB83[placement lower left]
