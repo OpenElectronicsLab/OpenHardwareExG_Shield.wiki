@@ -23,8 +23,8 @@ image::http://logicgate.nl/ace/eeg/gerbers4.png[screenshot 4]
 You'll also need to send the Bill of Materials. Some materials may be substituted depending on availability of specific parts.
 
 
-
-_______________________________________________________________________________________________
+Additional Contributor Comments
+-------------------------------
 
 
 
