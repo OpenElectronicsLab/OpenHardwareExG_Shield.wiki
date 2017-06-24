@@ -1,6 +1,5 @@
-*Welcome to the OpenHardwareExG_Shield wiki*
-
 _Compiling the KiCad files for manufacturing_
+---------------------------------------------
 
 We had our boards manufactured by OSHPark. (We've also had boards made in the past by GoldPhoenix.) Like most manufacturers, they do not accept KiCad files directly, but require Gerber and drill files. Fortunately, these are easy to generate in KiCad:
 
