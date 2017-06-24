@@ -3,15 +3,19 @@ _Compiling the KiCad files for manufacturing_
 We had our boards manufactured by OSHPark. (We've also had boards made in the past by GoldPhoenix.) Like most manufacturers, they do not accept KiCad files directly, but require Gerber and drill files. Fortunately, these are easy to generate in KiCad:
 
 Open the PCB file in KiCad and then select File: Plot.
+
 image::http://logicgate.nl/ace/eeg/gerbers1.png[screenshot 1]
 
 Check the settings, then click on Plot, then click on Generate Drill File.
+
 image::http://logicgate.nl/ace/eeg/gerbers2.png[screenshot 2]
 
 That's it! The Gerbers are generated. View them by clicking on the magnifying glass icon to open the Gerber viewer, then open the Gerber file.
+
 image::http://logicgate.nl/ace/eeg/gerbers3.png[screenshot 3]
 
 The Gerber viewer lets you view the various layers to check them.
+
 image::http://logicgate.nl/ace/eeg/gerbers4.png[screenshot 4]
 
 You'll also need to send the Bill of Materials. Some materials may be substituted depending on availability of specific parts.
