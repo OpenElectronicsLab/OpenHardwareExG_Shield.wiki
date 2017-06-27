@@ -57,4 +57,4 @@ image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19441869_101553424915888
 
 image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19442031_10155342491598815_6830242215558684701_o.jpg?oh=f2f661967f58282e371ef684baa823e6&oe=59C58D29[full image placement]
 
-next checking rotation from side of strip with cog weel and pin 1 on components.
+next checking rotation from side of strip with cog wheel and pin 1 on components.
