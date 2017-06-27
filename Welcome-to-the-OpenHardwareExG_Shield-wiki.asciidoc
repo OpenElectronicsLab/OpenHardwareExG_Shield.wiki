@@ -31,18 +31,18 @@ _Compiling open source hardware using a assembly service allows for rapid develo
 
 Kicad files show some libraries looked for opening schematic.
 dril files need to be flattened to one layer.  
-files for fudicials would need to be worked with to transition into macrofab.
-scale mm and auxiliary axis may need work. 
-placement shows components in lower left corner
-2nd and 3rd copper layers make it a 4 layer board necessary?
+files for fudicials would need to be worked with to transition into macrofab.? may not...
+scale mm and auxiliary axis is set to lower left corner of board.
+placement shows components in lower left corner if the output is in in or mm output in inches and use a spread sheet to open the file as fixed width set them open it multiply the inches by 1000 to get mills (1/1000th of a inch same for sizes). 
+2nd and 3rd copper layers make it a 4 layer board necessary posibly for shielding ground plane vias might help 2 layer board could be cheaper.
 
 image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/s480x480/19225122_924476811023384_3153849075740958674_n.png?oh=1c62bd5211ef4e2e1852bf6cf10f4365&oe=599D7FDA[3d rendered]
 
-parts list labeled gold phoenix mouser had all the parts findable after clarification in octopart
+parts list labeled gold phoenix mouser had all the parts findable after clarification in octopart insert mouser numbers for more clarification.
 
 image::https://scontent-ort2-1.xx.fbcdn.net/v/t1.0-0/p261x260/19275094_924468284357570_7733381328928490161_n.png?oh=9b64ff00e9adfcb91117b9366413a3c6&oe=59DA41D4[parts list]
 
-Openhardwareexg arduino shield component placement parts list and some are not on the list because of the insert atribute, and others do not have parts. so force insert option when making the position file in kicad file outputs.
+Openhardwareexg arduino shield component placement parts list and some are not on the list because of the insert atribute, and others do not have parts. so force insert option when making the position file in kicad file outputs and set it to inches then multiply the inches unit by 1000 to get mill.
 
 image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19417587_10155320278793815_6573864485039146385_o.jpg?oh=21c3d212a79187bfcfa17be9a510e2e2&oe=59E19529[xyzrspart1]
 
