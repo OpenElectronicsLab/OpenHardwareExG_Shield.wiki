@@ -50,6 +50,7 @@ image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19417587_101553202787938
 image::https://scontent.fewr1-4.fna.fbcdn.net/v/t31.0-8/19466530_10155329246368815_8868879848710407903_o.jpg?oh=2309e556f992a00d2355260aaed4893d&oe=59CEAB83[placement lower left]
 
 The parts list is tab seperated 
+
 #Designator	X-Loc	Y-Loc	Rotation	Side	Type	X-Size	Y-Size	Value	Footprint	Populate	MPN
 P1	375	1900	0	B	SMD	0	0	CONN_1	POGO_PAD	0	
 P2	375	1700	0	B	SMD	0	0	CONN_1	POGO_PAD	0	
