@@ -56,3 +56,6 @@ P1	375	1900	0	B	SMD	0	0	CONN_1	POGO_PAD	0
 P2	375	1700	0	B	SMD	0	0	CONN_1	POGO_PAD	0	
 ...
 
+image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19441869_10155342491588815_1725281806966366901_o.jpg?oh=1698932c1cf26d92ac85b6238fce0fc2&oe=5A0DB130[placement pictures]
+
+image::https://scontent.fewr1-3.fna.fbcdn.net/v/t31.0-8/19442031_10155342491598815_6830242215558684701_o.jpg?oh=f2f661967f58282e371ef684baa823e6&oe=59C58D29[full image placement]
